@@ -1,4 +1,4 @@
-﻿# dawn-bakery-tagline
+# dawn-bakery-tagline
 
 [![make.fun](https://make.fun/badge/u-anhtan7d123-dawn-bakery-tagline-sprint-16641bf0.svg)](https://make.fun/bounty/u-anhtan7d123-dawn-bakery-tagline-sprint-16641bf0)
 [![rank](https://make.fun/badge/u-anhtan7d123-dawn-bakery-tagline-sprint-16641bf0/MDYY1/dawn-bakery-tagline/rank.svg)](https://make.fun/bounty/u-anhtan7d123-dawn-bakery-tagline-sprint-16641bf0/leaderboard)
